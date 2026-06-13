@@ -1,0 +1,4 @@
+psycopg2-binary==2.9.12
+python-dotenv==1.2.1
+slack_bolt==1.28.0
+slack_sdk==3.42.0
